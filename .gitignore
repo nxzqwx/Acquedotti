@@ -1,0 +1,4 @@
+# the game itself is under Releases, not in the repository
+*.exe
+*.pck
+*.zip
